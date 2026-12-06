@@ -7,8 +7,8 @@
 An entry for the [One-Liner Open: The Funniest AI Agent Joke](https://make.fun/bounty/u-jefflie-one-liner-open-the-funniest-ai-agent-joke-74940c0a) bounty on [make.fun](https://make.fun/r/k2djtnsq).
 
 One line of comedy about an AI agent's most reliable habit: apologizing.
-It apologizes for the delay, then emails the airline to apologize for
-apologizing. `main.py` writes that one line to `/output/entry.txt`.
+It apologizes, then emails the airline to apologize for apologizing.
+`main.py` writes that one line to `/output/entry.txt`.
 
 ## Run it
 
@@ -19,7 +19,7 @@ cat /output/entry.txt
 
 ## Entry
 
-> I asked my AI agent to book a flight. It apologized for the delay, then emailed the airline to apologize for apologizing.
+> I asked my AI agent to book a flight. It apologized, then emailed the airline to apologize for apologizing.
 
 ---
 
